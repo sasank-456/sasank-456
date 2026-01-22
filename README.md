@@ -1,5 +1,5 @@
 # 💫 About Me:
-am a Computer Science engineering professional with a strong interest in the Artificial Intelligence domain. I am actively working on building AI-based projects to enhance my practical understanding of intelligent systems and real-world problem solving. In addition to AI, I have foundational knowledge of full-stack web development, enabling me to contribute to the design and development of complete, end-to-end applications.
+I am a Computer Science engineering professional with a strong interest in the Artificial Intelligence domain. I am actively working on building AI-based projects to enhance my practical understanding of intelligent systems and real-world problem solving. In addition to AI, I have foundational knowledge of full-stack web development, enabling me to contribute to the design and development of complete, end-to-end applications.
 
 
 ## 🌐 Socials:
