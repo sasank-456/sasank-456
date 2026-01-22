@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am currently pursuing btech 3 rd year in sastra unversity on Computer scinece engineering . I am intresting on Ai domain so i am planning to build projects on the ai based and i aso learned a little bit of the full stack web devlopment . i looking forward to join in to big mnc companies with a good amount of the package<br>
+am a Computer Science engineering professional with a strong interest in the Artificial Intelligence domain. I am actively working on building AI-based projects to enhance my practical understanding of intelligent systems and real-world problem solving. In addition to AI, I have foundational knowledge of full-stack web development, enabling me to contribute to the design and development of complete, end-to-end applications.<br>
 
 
 ## 🌐 Socials:
